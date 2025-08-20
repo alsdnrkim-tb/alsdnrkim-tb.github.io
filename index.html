@@ -1,11 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>자기소개 페이지</title>
+    <style>
+      body {
+        font-family: "Pretendard", "Noto Sans KR", sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+        color: #333;
+      }
+
+      header {
+        text-align: center;
+        padding: 2rem 1rem;
+        background-color: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(8px);
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        margin: 0;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        color: #555;
+      }
+
+      main {
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 1rem;
+      }
+
+      section {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        margin-bottom: 2rem;
+        padding: 1.5rem;
+        transition: transform 0.2s;
+      }
+
+      section:hover {
+        transform: translateY(-4px);
+      }
+
+      h2 {
+        border-bottom: 2px solid #90caf9;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1rem;
+        color: #1976d2;
+      }
+
+      ul {
+        list-style-type: square;
+        padding-left: 1.5rem;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+        color: #555;
+      }
+
+      a {
+        color: #1976d2;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
   </head>
   <body>
-    111111
+    <header>
+      <h1>안녕하세요! 👋</h1>
+      <p>저는 개발을 즐기는 사람입니다.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>About Me</h2>
+        <p>
+          저는 웹 개발과 백엔드 개발에 관심이 많습니다. 새로운 기술을 배우고,
+          실험해보고, 공유하는 것을 좋아합니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML / CSS / JavaScript</li>
+          <li>Java / Spring Boot</li>
+          <li>MySQL / PostgreSQL</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <p>
+          제가 만든 프로젝트들은 제
+          <a href="https://github.com/your-username" target="_blank">GitHub</a
+          >에서 확인하실 수 있습니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>📧 이메일: your.email@example.com</p>
+        <p>
+          💼 LinkedIn:
+          <a href="https://linkedin.com/in/your-id" target="_blank"
+            >linkedin.com/in/your-id</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer>© 2025 Your Name. All rights reserved.</footer>
   </body>
 </html>
